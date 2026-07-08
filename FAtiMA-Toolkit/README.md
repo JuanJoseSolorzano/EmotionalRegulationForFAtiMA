@@ -4,7 +4,7 @@ A C# library that integrates **James Gross's process model of emotion regulation
 
 ## How to usage
 
-Copy one of the EmotionalRegulation folder and add it into the FAtiMA-Toolkit/Assets folder
+Copy one of the EmotionalRegulation folder and add it into the `FAtiMA-Toolkit/Assets/` folder.
 
 ## Overview
 
